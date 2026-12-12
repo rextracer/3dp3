@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+/*
+  Brand colors. Swap these when the identity is ready.
+  The wordmark lives in src/lib/brand.ts. Fonts load in layout.tsx.
+*/
+@theme inline {
+  --color-canvas: #12110f;
+  --color-raised: #1c1b17;
+  --color-line: #34322c;
+  --color-ink: #ece7dc;
+  --color-dim: #a39c90;
+  --color-faint: #746e64;
+  --color-paper: #e6e1d4;
+  --color-paper-ink: #1a1814;
+  --color-copper: #c4622d;
+  --color-copper-hot: #d4783c;
+  --color-copper-text: #e4b08a;
+  --color-copper-ink: #1a100a;
+  --font-sans: var(--font-body-face), "IBM Plex Sans", ui-sans-serif, sans-serif;
+  --font-display: var(--font-display-face), "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-mono: var(--font-mono-face), "IBM Plex Mono", ui-monospace, monospace;
+}
+
+html {
+  background: #12110f;
+  color-scheme: dark;
+}
+
+body {
+  background: #12110f;
+  color: #ece7dc;
+  font-family: var(--font-body-face), "IBM Plex Sans", ui-sans-serif, sans-serif;
+}
+
+::selection {
+  background: #c4622d;
+  color: #1a100a;
+}
+
+:focus-visible {
+  outline: 2px solid #e4b08a;
+  outline-offset: 2px;
+}
+
+.cart-dialog {
+  margin: 0;
+  height: 100%;
+  max-height: 100%;
+  width: 100%;
+  max-width: 100%;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  overflow: hidden;
+}
+
+.cart-dialog::backdrop {
+  background: rgba(8, 7, 6, 0.72);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}
